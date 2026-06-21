@@ -1,0 +1,44 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 40px;
+  justify-content: flex-end;
+  background-color: var(--bg);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+}
+
+.textGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.heading {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 34px;
+  color: var(--dark);
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 18px;
+  line-height: 26px;
+  color: var(--gray);
+  margin-top: 6px;
+  margin-bottom: 0;
+}
+
+.buttonGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px; /* Space between text and button group */
+}

@@ -1,0 +1,19 @@
+.button {
+  width: 100%;
+  height: 46px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.button:active {
+  opacity: 0.9;
+}
